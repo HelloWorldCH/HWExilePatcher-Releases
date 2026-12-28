@@ -1,0 +1,30 @@
+name: Bug report / แจ้งบั๊ก
+description: Something does not work / มีอะไรใช้ไม่ได้
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Patcher version / เวอร์ชันโปรแกรม
+      placeholder: v0.1.13
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: Game client / ตัวเกม
+      options: [Standalone (Content.ggpk), Steam, Epic]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / เกิดอะไรขึ้น
+      description: Which patches were on, and what did you see? / เปิดแพตช์ไหนอยู่ และเห็นอะไร
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file / ไฟล์ log
+      description: "Help and tools > Export Log, then drag the file here. Issues are public. / วิธีใช้และเครื่องมือ > Export Log แล้วลากไฟล์มาวาง (ทุกคนเห็นได้)"
